@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Fullstack kursi, 1-dars: tanishuv va yo'l xaritasi"
+    />
+    <title>Fullstack kursi: 1-dars</title>
+    <link rel="preload" as="image" href="/images/hero.webp" type="image/webp" />
+  </head>
+  <body>
+    <main id="deck" aria-live="polite">
+      <!-- 1. Sarlavha -->
+      <section class="slide s1" aria-label="Sarlavha">
+        <div class="s1-text">
+          <h1 class="title-hero" data-a>Fullstack kursi</h1>
+          <p class="lead" data-a>1-dars: tanishuv va yo'l xaritasi</p>
+        </div>
+        <img
+          class="s1-img"
+          data-a
+          src="/images/hero.webp"
+          width="1344"
+          height="768"
+          fetchpriority="high"
+          alt="Qorong'i fonda bir-biriga ulangan bloklar: frontend, backend va database ma'nosidagi abstrakt shakl, ko'k aksent bilan"
+        />
+      </section>
+
+      <!-- 2. Hook -->
+      <section class="slide s2" aria-label="Hook">
+        <div class="s2-text">
+          <h2 class="title" data-a>Bosganda ortida nima bo'ladi?</h2>
+          <ul class="s2-list">
+            <li data-a>
+              <svg class="ico" viewBox="0 0 32 32" aria-hidden="true">
+                <circle
+                  cx="16"
+                  cy="16"
+                  r="11"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
+              </svg>
+              <span>YouTube'da video qidirasiz.</span>
+            </li>
+            <li data-a>
+              <svg class="ico" viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="6" y="6" width="20" height="20" fill="currentColor" />
+              </svg>
+              <span>Uzum'da savatga qo'shasiz.</span>
+            </li>
+            <li data-a>
+              <svg class="ico" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 5 L28 26 H4 Z" fill="currentColor" />
+              </svg>
+              <span>Telegram'da xabar yuborasiz.</span>
+            </li>
+          </ul>
+          <p class="s2-q" data-a>
+            Telefoningiz bularning hammasini o'zida saqlaydimi?
+          </p>
+          <p class="small" data-a>Javobi dars oxirida.</p>
+        </div>
+        <img
+          class="s2-img"
+          data-a
+          src="/images/hook.webp"
+          width="1344"
+          height="768"
+          loading="lazy"
+          alt="Telefon ekranining siluetidan chiqayotgan ingichka ko'k chiziqlar uzoqdagi serverga boradi"
+        />
+      </section>
+
+      <!-- 3. Men haqimda -->
+      <section class="slide s3" aria-label="Men haqimda">
+        <img
+          class="s3-img"
+          data-a
+          src="/images/about.webp"
+          width="1152"
+          height="896"
+          loading="lazy"
+          alt="Qorong'i ish stoli: noutbuk, chiroq va daftar, odamsiz"
+        />
+        <div class="s3-text">
+          <h2 class="title-m" data-a>Firdavs Normurodov</h2>
+          <div class="facts" data-a>
+            <div class="fact"><b>5</b><span>guruh o'qitganman</span></div>
+            <div class="fact">
+              <b>2025</b><span>yildan Najot Ta'limda</span>
+            </div>
+            <div class="fact">
+              <b>Jamoaviy</b><span>loyihalar qilganman</span>
+            </div>
+          </div>
+          <a
+            class="link-out"
+            data-a
+            href="https://firdavsdev.uz"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Loyihalarim: firdavsdev.uz</a
+          >
+          <p class="s3-mission" data-a>
+            Mening vazifam: hamma narsani aytib berish emas, o'zingiz
+            o'rganishni o'rgatish.
+          </p>
+        </div>
+      </section>
+
+      <!-- 4. Tanishamiz -->
+      <section class="slide s4" aria-label="Tanishamiz">
+        <h2 class="title" data-a>Tanishamiz</h2>
+        <ol class="s4-list">
+          <li data-a>
+            <b>01</b><span>Ismingiz, qayerdansiz, nima bilan bandsiz</span>
+          </li>
+          <li data-a>
+            <b>02</b><span>Eng ko'p kiradigan saytingiz yoki ilovangiz</span>
+          </li>
+          <li data-a>
+            <b>03</b><span>Bugun shu yerda bo'lishingizning bitta sababi</span>
+          </li>
+        </ol>
+        <ul class="rules">
+          <li data-a>Savol berish: kuchlilik.</li>
+          <li data-a>“Bilmayman”: halol javob.</li>
+          <li data-a>Xato qilish: normal.</li>
+        </ul>
+      </section>
+
+      <!-- 5. Nega fullstack? -->
+      <section class="slide s5" aria-label="Nega fullstack?">
+        <div class="s5-top">
+          <h2 class="title" data-a>Nega fullstack?</h2>
+          <img
+            class="s5-img"
+            data-a
+            src="/images/goals.webp"
+            width="1152"
+            height="896"
+            loading="lazy"
+            alt="Abstrakt chorraha: to'rt yo'l, ulardan bittasi ko'k rangda yoritilgan"
+          />
+        </div>
+        <ul class="opts">
+          <li data-a style="--k: 0"><b>A</b><span>Ishga kirish</span></li>
+          <li data-a style="--k: 1">
+            <b>B</b><span>Freelance va xorijiy mijozlar</span>
+          </li>
+          <li data-a style="--k: 2">
+            <b>C</b><span>O'z mahsulotim yoki startapim</span>
+          </li>
+          <li data-a style="--k: 3">
+            <b>D</b><span>Kasb almashtirish yoki qiziqish</span>
+          </li>
+        </ul>
+        <blockquote class="quote" data-a>
+          Yaxshi maqsad ko'rinadigan natija bilan yoziladi: “Kurs oxirigacha
+          to'lov qabul qiladigan sayt qilib, GitHub'ga qo'yaman.”
+        </blockquote>
+      </section>
+
+      <!-- 6. Darajangizni aniqlaymiz -->
+      <section class="slide s6" aria-label="Darajangizni aniqlaymiz">
+        <h2 class="s6-eyebrow" data-a>Darajangizni aniqlaymiz</h2>
+        <p class="s6-big" data-a>Bu imtihon emas.</p>
+        <ul class="s6-list">
+          <li data-a>Natijani faqat men ko'raman.</li>
+          <li data-a>Maqsad: sizga mos tezlikni topish.</li>
+          <li data-a>
+            Bilmasangiz, “bilmayman” deb yozing yoki taxmin qiling.
+          </li>
+        </ul>
+        <p class="small" data-a>Hamma topshiriq so'z bilan, kod yo'q.</p>
+      </section>
+
+      <!-- 7. Fullstack = restoran -->
+      <section class="slide s7" aria-label="Fullstack = restoran">
+        <div class="s7-top">
+          <h2 class="title-m" data-a>Fullstack = restoran</h2>
+          <img
+            class="s7-img"
+            data-a
+            src="/images/restaurant.webp"
+            width="1344"
+            height="768"
+            loading="lazy"
+            alt="Izometrik restoran kesimi: zal, oshxona va ombor, oshxona ko'k rangda yoritilgan"
+          />
+        </div>
+        <div class="chain">
+          <div class="node">
+            <div class="link">
+              <i class="dot"></i>
+              <h3>Frontend:</h3>
+              <p class="what">zal va menyu.</p>
+              <p class="desc">Ko'rinadigan narsa.</p>
+            </div>
+            <i class="wire"></i>
+          </div>
+          <div class="node">
+            <div class="link">
+              <i class="dot"></i>
+              <h3>API:</h3>
+              <p class="what">ofitsiant.</p>
+              <p class="desc">So'rovni oshxonaga olib boradi.</p>
+            </div>
+            <i class="wire"></i>
+          </div>
+          <div class="node">
+            <div class="link">
+              <i class="dot"></i>
+              <h3>Backend:</h3>
+              <p class="what">oshxona.</p>
+              <p class="desc">Qoidalar va qarorlar.</p>
+            </div>
+            <i class="wire"></i>
+          </div>
+          <div class="node">
+            <div class="link">
+              <i class="dot"></i>
+              <h3>Database:</h3>
+              <p class="what">ombor.</p>
+              <p class="desc">Ma'lumotlar saqlanadigan joy.</p>
+            </div>
+          </div>
+        </div>
+        <p class="s7-example" data-a>
+          Telegram'da “Salom” yozdingiz. Zal, ofitsiant, oshxona, ombor, keyin
+          do'stingiz ekrani.
+        </p>
+        <p class="s7-sum" data-a>
+          Fullstack: shu zanjirning hamma bo'g'ini bilan ishlay olish.
+        </p>
+      </section>
+
+      <!-- 8. Uch saytni xaritaga solamiz -->
+      <section class="slide s8" aria-label="Uch saytni xaritaga solamiz">
+        <h2 class="title-m" data-a>Uch saytni xaritaga solamiz</h2>
+        <div class="table" role="table">
+          <div class="trow thead" role="row" data-a>
+            <span role="columnheader">Sayt</span>
+            <span role="columnheader">Frontend: ko'rinadi</span>
+            <span role="columnheader">Backend: qaror qiladi</span>
+            <span role="columnheader">Database: saqlanadi</span>
+          </div>
+          <div class="trow body" role="row">
+            <span class="site" role="cell">YouTube</span>
+            <span role="cell" data-label="Frontend: ko'rinadi"
+              >Video, qidiruv, like tugmasi</span
+            >
+            <span role="cell" data-label="Backend: qaror qiladi"
+              >Sizga nimani ko'rsatishni tanlaydi, ko'rishlarni sanaydi</span
+            >
+            <span role="cell" data-label="Database: saqlanadi"
+              >Videolar, izohlar, like'lar</span
+            >
+          </div>
+          <div class="trow body" role="row">
+            <span class="site" role="cell">Uzum</span>
+            <span role="cell" data-label="Frontend: ko'rinadi"
+              >Mahsulot, narx, savat</span
+            >
+            <span role="cell" data-label="Backend: qaror qiladi"
+              >Omborda bormi, narx qancha, to'lov o'tdimi</span
+            >
+            <span role="cell" data-label="Database: saqlanadi"
+              >Mahsulotlar, buyurtmalar, foydalanuvchilar</span
+            >
+          </div>
+          <div class="trow body" role="row">
+            <span class="site" role="cell">Telegram</span>
+            <span role="cell" data-label="Frontend: ko'rinadi"
+              >Chat, xabar maydoni</span
+            >
+            <span role="cell" data-label="Backend: qaror qiladi"
+              >Xabarni to'g'ri odamga yetkazadi</span
+            >
+            <span role="cell" data-label="Database: saqlanadi"
+              >Yozishmalar tarixi, kontaktlar</span
+            >
+          </div>
+        </div>
+        <p class="rule" data-a>
+          Eng muhim qoida: narx, ruxsat va to'lov doim backend'da tekshiriladi.
+          <em>Frontend'ga ishonib bo'lmaydi.</em>
+        </p>
+      </section>
+
+      <!-- 9. 8 oyda natijaga qanday yetamiz -->
+      <section class="slide s9" aria-label="8 oyda natijaga qanday yetamiz">
+        <div class="s9-head">
+          <h2 class="title-m" data-a>8 oyda natijaga qanday yetamiz</h2>
+          <p class="lead" data-a>Katta sakrash emas, kichik ishlar.</p>
+        </div>
+        <ol class="steps">
+          <li data-a>
+            <b>1</b><span>Har darsdan keyin uy ishi, o'z vaqtida.</span>
+          </li>
+          <li data-a>
+            <b>2</b
+            ><span
+              >Tushunmay qolsangiz: avval o'zingiz izlang, keyin savol
+              bering.</span
+            >
+          </li>
+          <li data-a>
+            <b>3</b
+            ><span
+              >Har kuni kichik mashq: bitta sahifa, bitta masala, bitta xato
+              tuzatish.</span
+            >
+          </li>
+          <li data-a><b>4</b><span>Har oy ishlaydigan kichik natija.</span></li>
+          <li data-a>
+            <b>5</b
+            ><span>AI'dan foydalaning, lekin tushuntira oladigan bo'ling.</span>
+          </li>
+        </ol>
+        <div class="road" data-a>
+          <ol class="stages">
+            <li><i></i><span>Web asoslari</span></li>
+            <li><i></i><span>Backend</span></li>
+            <li><i></i><span>Frontend</span></li>
+            <li><i></i><span>Fullstack loyiha</span></li>
+          </ol>
+          <div class="parallel">
+            <i></i><span>Algoritmlar hamma bosqich bilan parallel.</span>
+          </div>
+        </div>
+        <p class="s9-foot" data-a>
+          Kichik ishlar yig'indisi: portfolio. Kurs ishga kafolat bermaydi, u
+          yo'lni va ko'nikmani beradi.
+        </p>
+      </section>
+
+      <!-- 10. Uy ishi -->
+      <section class="slide s10" aria-label="Uy ishi">
+        <div class="s10-main">
+          <h2 class="title-m" data-a>Uy ishi: Sayt xaritasi</h2>
+          <ol class="steps hw">
+            <li data-a>
+              <b>1</b><span>Har kuni ishlatadigan saytingizni tanlang.</span>
+            </li>
+            <li data-a>
+              <b>2</b
+              ><span
+                >Xaritani to'ldiring: Frontend (3 narsa), Backend (3 qaror),
+                Database (5 narsa).</span
+              >
+            </li>
+            <li data-a>
+              <b>3</b
+              ><span
+                >Bitta hikoya: “Men tugmani bosdim. Shundan keyin...” (5
+                qadam).</span
+              >
+            </li>
+            <li data-a>
+              <b>4</b
+              ><span
+                >Savol: bazasi bir kunga o'chib qolsa, nima ko'rinmaydi?</span
+              >
+            </li>
+          </ol>
+          <p class="small" data-a>
+            To'g'ri javob bitta emas: mantiqli va aynan shu saytga xos bo'lsin.
+          </p>
+        </div>
+        <img
+          class="s10-img"
+          data-a
+          src="/images/homework.webp"
+          width="1344"
+          height="768"
+          loading="lazy"
+          alt="Qorong'i xarita va nuqtalar: ko'k rangda bog'langan nuqtalar yo'li"
+        />
+        <div class="s10-end">
+          <p class="finish" data-a>
+            <span>Fullstack, bu ...</span
+            ><i class="blank" aria-hidden="true"></i>
+          </p>
+          <p class="ask" data-a>Savollar?</p>
+        </div>
+      </section>
+    </main>
+
+    <div class="counter" id="counter" aria-hidden="true">01 / 10</div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

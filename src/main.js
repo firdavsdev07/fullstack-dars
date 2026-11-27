@@ -1,9 +1,4 @@
-import '@fontsource/inter/latin-400.css';
-import '@fontsource/inter/latin-ext-400.css';
-import '@fontsource/inter/latin-700.css';
-import '@fontsource/inter/latin-ext-700.css';
-import '@fontsource/inter/latin-800.css';
-import '@fontsource/inter/latin-ext-800.css';
+import '@fontsource-variable/nunito';
 import './style.css';
 
 const slides = Array.from(document.querySelectorAll('.slide'));
@@ -16,7 +11,6 @@ const pad = (n) => String(n).padStart(2, '0');
 slides.forEach((slide) => {
   slide.querySelectorAll('[data-a]').forEach((el, i) => el.style.setProperty('--i', i));
   slide.querySelectorAll('.node').forEach((el, i) => el.style.setProperty('--n', i));
-  slide.querySelectorAll('.trow.body').forEach((el, i) => el.style.setProperty('--n', i));
 });
 
 let current = -1;
